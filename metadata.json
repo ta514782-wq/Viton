@@ -1,0 +1,6 @@
+{
+  "name": "Kolors Virtual Try-On",
+  "description": "A high-fidelity virtual try-on studio powered by Kwai-Kolors, allowing you to visualize garments on any person with realistic identity preservation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
